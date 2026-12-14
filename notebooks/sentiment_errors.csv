@@ -1,0 +1,5 @@
+﻿record_id,tweet_text,label,sentiment,reason,comments,error_category
+1027,Triage category 2 presentation volumes at the children’s hospital ED trending above the five-year mean this quarter.,positive,neutral,Factual report on presentation volumes without clear positive or negative judgment.,,vocabulary
+1295,ED wait at emergency was 2 hours but the nurses were absolutely incredible once we got in.,positive,negative,Reports a 2 hour wait delay despite praising nurses.,,mixed sentiment
+1331,The wait at the children’s hospital ED wasn’t as bad as people say. In and out in all night.,negative,positive,Favourable view that the wait wasn't as bad as people say.,,sarcasm
+1373,Waited 5 hours but the doctor who finally saw dad was thorough and kind.,positive,negative,"Reports a service failure/delay of waiting 5 hours, despite praising the doctor.",,mixed sentiment

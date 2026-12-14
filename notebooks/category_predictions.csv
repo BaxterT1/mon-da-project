@@ -1,0 +1,25 @@
+record_id,category,short_summary
+1,Delivery,Parcel arrived late and the box was damaged.
+2,Pricing,Charged twice for order and missing refund.
+3,Product Quality,Headphones stopped working after one week.
+4,Account Access,Unable to sign in after password reset.
+5,Customer Support,Support took three days and ignored question.
+6,Technical Issue,App crashes when opening billing page.
+7,Delivery,Delivery took much longer than promised.
+8,Pricing,Discount code disappeared before payment.
+9,Product Quality,Jacket stitching came loose after first wash.
+10,Account Access,Cannot log in on laptop after password change.
+11,Customer Support,Had to repeat issue to multiple agents.
+12,Technical Issue,Website freezes when uploading ID document.
+13,Delivery,Order never arrived and tracking is stuck.
+14,Pricing,Monthly subscription fee is too high.
+15,Product Quality,Charger overheats and smells like plastic.
+16,Account Access,Activation email never arrived after account creation.
+17,Customer Support,Wait time for support was very frustrating.
+18,Technical Issue,Dashboard charts are blank and export fails.
+19,Delivery,Courier left package at wrong building.
+20,Pricing,Premium plan feels overpriced.
+21,Product Quality,Lid does not close properly and looks warped.
+22,Account Access,Getting session invalid error right after login.
+23,Customer Support,Support failed to follow up on replacement.
+24,Technical Issue,Search page times out when filtering by category.

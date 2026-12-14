@@ -1,0 +1,51 @@
+record_id,sentiment,reason,model_version,run_date
+1015,positive,Lightning fast service and sarcastic or genuinely fast praise indicates a favourable experience with no reported service failure.,gemini-3.5-flash-lite,2026-12-14
+1027,neutral,Factual report on presentation volumes without clear positive or negative judgment.,gemini-3.5-flash-lite,2026-12-14
+1028,neutral,Factual job posting announcement.,gemini-3.5-flash-lite,2026-12-14
+1029,neutral,Factual announcement about updated clinical pathway documents.,gemini-3.5-flash-lite,2026-12-14
+1032,negative,Reports long wait and system failure.,gemini-3.5-flash-lite,2026-12-14
+1033,negative,"Reports a service failure with the waiting room falling apart, despite praising care.",gemini-3.5-flash-lite,2026-12-14
+1038,positive,Clearly favourable experience with telehealth follow-up and no service failure reported.,gemini-3.5-flash-lite,2026-12-14
+1039,negative,Reports long wait time and states the situation is not okay.,gemini-3.5-flash-lite,2026-12-14
+1041,negative,Sarcastic tweet highlighting a long wait time.,gemini-3.5-flash-lite,2026-12-14
+1045,positive,Clearly favourable feedback thanking the triage team with no service failure.,gemini-3.5-flash-lite,2026-12-14
+1057,negative,"Reports a 90 minute wait time, which is a delay/access problem under the decision rule.",gemini-3.5-flash-lite,2026-12-14
+1059,positive,Clearly favourable experience with telehealth follow-up.,gemini-3.5-flash-lite,2026-12-14
+1066,positive,Clearly favourable experience with telehealth follow-up.,gemini-3.5-flash-lite,2026-12-14
+1070,negative,Sarcastic complaint about parking costs and a long wait time.,gemini-3.5-flash-lite,2026-12-14
+1075,positive,Clearly favourable experience with the nurse practitioner.,gemini-3.5-flash-lite,2026-12-14
+1079,negative,Reports rude and dismissive staff behavior.,gemini-3.5-flash-lite,2026-12-14
+1084,neutral,Factual report of quarterly figures.,gemini-3.5-flash-lite,2026-12-14
+1090,positive,Clearly favourable experience with telehealth follow-up.,gemini-3.5-flash-lite,2026-12-14
+1113,neutral,Factual reminder about fast-track streams.,gemini-3.5-flash-lite,2026-12-14
+1139,neutral,Factual reminder about fast-track streams.,gemini-3.5-flash-lite,2026-12-14
+1140,negative,Reports severe understaffing and system failure.,gemini-3.5-flash-lite,2026-12-14
+1150,negative,Reports rude and dismissive staff behavior.,gemini-3.5-flash-lite,2026-12-14
+1152,negative,Sarcastic complaint about a 5 hour wait.,gemini-3.5-flash-lite,2026-12-14
+1180,negative,Reports rude and dismissive staff behavior.,gemini-3.5-flash-lite,2026-12-14
+1191,positive,Clearly favourable experience with fast discharge.,gemini-3.5-flash-lite,2026-12-14
+1240,negative,Sarcastic complaint about a 2 hour wait.,gemini-3.5-flash-lite,2026-12-14
+1242,negative,Reports rude and dismissive staff behavior.,gemini-3.5-flash-lite,2026-12-14
+1255,negative,Reports an access problem with no answer on the phone.,gemini-3.5-flash-lite,2026-12-14
+1258,negative,Reports an access problem with no answer on the phone.,gemini-3.5-flash-lite,2026-12-14
+1259,positive,Favourable view that the wait wasn't as bad as people say.,gemini-3.5-flash-lite,2026-12-14
+1295,negative,Reports a 2 hour wait delay despite praising nurses.,gemini-3.5-flash-lite,2026-12-14
+1331,positive,Favourable view that the wait wasn't as bad as people say.,gemini-3.5-flash-lite,2026-12-14
+1335,neutral,Factual recruitment announcement.,gemini-3.5-flash-lite,2026-12-14
+1342,positive,Clearly favourable praise for the triage team.,gemini-3.5-flash-lite,2026-12-14
+1345,positive,Clearly favourable praise for the triage team.,gemini-3.5-flash-lite,2026-12-14
+1346,neutral,Factual information session announcement.,gemini-3.5-flash-lite,2026-12-14
+1349,neutral,Factual recruitment announcement.,gemini-3.5-flash-lite,2026-12-14
+1352,positive,Clearly favourable experience with telehealth follow-up.,gemini-3.5-flash-lite,2026-12-14
+1355,neutral,Factual reminder about fast-track streams.,gemini-3.5-flash-lite,2026-12-14
+1357,neutral,Factual reminder about fast-track streams.,gemini-3.5-flash-lite,2026-12-14
+1358,negative,Reports a long wait time and questions acceptability.,gemini-3.5-flash-lite,2026-12-14
+1359,positive,Clearly favourable experience with telehealth follow-up.,gemini-3.5-flash-lite,2026-12-14
+1367,neutral,Factual update on admission criteria.,gemini-3.5-flash-lite,2026-12-14
+1373,negative,"Reports a service failure/delay of waiting 5 hours, despite praising the doctor.",gemini-3.5-flash-lite,2026-12-14
+1385,positive,Clearly favourable experience with fast discharge.,gemini-3.5-flash-lite,2026-12-14
+1386,positive,Clearly favourable experience with the nurse practitioner.,gemini-3.5-flash-lite,2026-12-14
+1389,negative,Reports a service failure with the waiting room falling apart.,gemini-3.5-flash-lite,2026-12-14
+1393,negative,Reports an understaffing problem.,gemini-3.5-flash-lite,2026-12-14
+1404,negative,Sarcastic complaint about parking cost and a long wait.,gemini-3.5-flash-lite,2026-12-14
+1421,negative,Reports ambulance ramping and severe delays.,gemini-3.5-flash-lite,2026-12-14
