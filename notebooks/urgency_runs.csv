@@ -1,0 +1,145 @@
+run,record_id,category,short_summary,urgency
+iter0,1,Delivery,Parcel arrived four days late and box was damaged.,Medium
+iter0,2,Pricing,Charged twice for order and missing refund.,High
+iter0,3,Product Quality,Headphones stopped working after one week.,High
+iter0,4,Account Access,Unable to sign in despite resetting password.,High
+iter0,5,Customer Support,Support took three days and ignored question.,Medium
+iter0,6,Technical Issue,Mobile app crashes on the billing page.,High
+iter0,7,Delivery,Delivery took much longer than promised.,Medium
+iter0,8,Pricing,Discount code disappeared before payment.,Medium
+iter0,9,Product Quality,Jacket stitching came loose after first wash.,Medium
+iter0,10,Account Access,Cannot log in on laptop after password change.,High
+iter0,11,Customer Support,Had to repeat issue to three different agents.,Medium
+iter0,12,Technical Issue,Website freezes when uploading ID document.,High
+iter0,13,Delivery,Order never arrived and tracking is stuck.,High
+iter0,14,Pricing,Monthly subscription fee is too high.,Low
+iter0,15,Product Quality,Charger overheats and smells like plastic.,High
+iter0,16,Account Access,Activation email never arrived after account creation.,High
+iter0,17,Customer Support,Frustrating wait time for problem resolution.,Medium
+iter0,18,Technical Issue,Dashboard charts are blank and export fails.,High
+iter0,19,Delivery,Courier left package at wrong building.,Low
+iter0,20,Pricing,Premium plan feels overpriced for features.,Low
+iter0,21,Product Quality,Lid does not close properly and looks warped.,Medium
+iter0,22,Account Access,Constant invalid session error right after login.,High
+iter0,23,Customer Support,Nobody followed up on promised replacement.,High
+iter0,24,Technical Issue,Search page times out when filtering by category.,High
+iter1,1,Delivery,Parcel arrived late and the box was damaged.,Low
+iter1,2,Pricing,"Charged twice for order, awaiting refund.",Medium
+iter1,3,Product Quality,Headphones stopped working after one week.,High
+iter1,4,Account Access,Unable to sign in despite password resets.,High
+iter1,5,Customer Support,Support team slow and unhelpful.,Medium
+iter1,6,Technical Issue,App crashes when opening billing page.,High
+iter1,7,Delivery,Delivery took much longer than promised.,Low
+iter1,8,Pricing,Discount code disappeared before payment.,Low
+iter1,9,Product Quality,Jacket stitching came loose after washing.,High
+iter1,10,Account Access,Cannot log in on laptop after password change.,High
+iter1,11,Customer Support,Had to repeat issue to multiple staff members.,Medium
+iter1,12,Technical Issue,Website freezes during ID document upload.,High
+iter1,13,Delivery,Order never arrived and tracking is stuck.,High
+iter1,14,Pricing,Monthly subscription fee is too high.,Low
+iter1,15,Product Quality,Charger overheats and smells like plastic.,High
+iter1,16,Account Access,Activation email never arrived.,High
+iter1,17,Customer Support,Support wait time was frustratingly long.,Medium
+iter1,18,Technical Issue,Charts are blank and export button fails.,High
+iter1,19,Delivery,Courier left package at wrong building.,Low
+iter1,20,Pricing,Premium plan feels overpriced.,Low
+iter1,21,Product Quality,Lid does not close and looks warped.,High
+iter1,22,Account Access,Session invalid error immediately after login.,High
+iter1,23,Customer Support,No follow-up on promised replacement.,Medium
+iter1,24,Technical Issue,Search page times out when filtering.,High
+iter2,1,Delivery,Parcel arrived late and box was damaged.,Medium
+iter2,2,Pricing,Charged twice without refund.,High
+iter2,3,Product Quality,Headphones stopped working quickly.,High
+iter2,4,Account Access,Unable to sign in despite resetting password.,High
+iter2,5,Customer Support,Slow support response failing to answer question.,Medium
+iter2,6,Technical Issue,Mobile app crashes on billing page.,High
+iter2,7,Delivery,Delivery took much longer than promised.,Medium
+iter2,8,Pricing,Discount code disappeared before payment.,Medium
+iter2,9,Product Quality,Jacket stitching came loose.,High
+iter2,10,Account Access,Cannot log in on laptop after password change.,High
+iter2,11,Customer Support,Had to repeat issue to multiple agents.,Medium
+iter2,12,Technical Issue,Website freezes during document upload.,High
+iter2,13,Delivery,Order never arrived with stuck tracking.,High
+iter2,14,Pricing,Monthly subscription fee is too high.,Low
+iter2,15,Product Quality,Charger overheats and smells like plastic.,High
+iter2,16,Account Access,Activation email never arrived.,High
+iter2,17,Customer Support,Long wait time for support resolution.,Low
+iter2,18,Technical Issue,Charts are blank and export button fails.,High
+iter2,19,Delivery,Courier left package at wrong building.,Low
+iter2,20,Pricing,Premium plan feels overpriced.,Low
+iter2,21,Product Quality,Lid does not close and looks warped.,High
+iter2,22,Account Access,Repeated session invalid errors after login.,High
+iter2,23,Customer Support,No follow up on promised replacement.,Medium
+iter2,24,Technical Issue,Search page times out when filtering.,High
+run1,1,Delivery,Parcel arrived late with a damaged box.,Medium
+run1,2,Pricing,Double charged and missing refund.,High
+run1,3,Product Quality,Headphones stopped working after a week.,High
+run1,4,Account Access,Unable to sign in after password reset.,High
+run1,5,Customer Support,Slow support response failing to answer questions.,Medium
+run1,6,Technical Issue,App crashes when opening billing page.,High
+run1,7,Delivery,Delivery took much longer than promised.,Medium
+run1,8,Pricing,Discount code disappeared before payment.,Medium
+run1,9,Product Quality,Jacket stitching came loose after first wash.,High
+run1,10,Account Access,Cannot log in on laptop after password change.,High
+run1,11,Customer Support,Had to repeat issue to multiple agents.,Medium
+run1,12,Technical Issue,Website freezes during ID document upload.,High
+run1,13,Delivery,Order never arrived and tracking is stuck.,High
+run1,14,Pricing,Monthly subscription fee is too high.,Low
+run1,15,Product Quality,Charger overheats and smells like plastic.,High
+run1,16,Account Access,Activation email never arrived.,High
+run1,17,Customer Support,Long wait time for support resolution.,Medium
+run1,18,Technical Issue,Dashboard charts blank and export does nothing.,High
+run1,19,Delivery,Courier left package at wrong building.,Medium
+run1,20,Pricing,Premium plan feels overpriced.,Low
+run1,21,Product Quality,Lid does not close properly and looks warped.,High
+run1,22,Account Access,Getting invalid session error right after login.,High
+run1,23,Customer Support,Support did not follow up on promised replacement.,Medium
+run1,24,Technical Issue,Search page times out when filtering.,Medium
+run2,1,Delivery,Parcel arrived late with a damaged box.,Medium
+run2,2,Pricing,Charged twice for an order without a refund.,High
+run2,3,Product Quality,Headphones stopped working after one week.,High
+run2,4,Account Access,Cannot sign in despite resetting password.,High
+run2,5,Customer Support,Slow support response failing to answer questions.,Medium
+run2,6,Technical Issue,App crashes when opening the billing page.,High
+run2,7,Delivery,Delivery took much longer than promised.,Medium
+run2,8,Pricing,Discount code disappeared before payment.,Medium
+run2,9,Product Quality,Jacket stitching came loose after first wash.,High
+run2,10,Account Access,Cannot log in on laptop after password change.,High
+run2,11,Customer Support,Had to repeat issue to multiple agents.,Medium
+run2,12,Technical Issue,Website freezes when uploading ID document.,High
+run2,13,Delivery,Order never arrived and tracking is stuck.,High
+run2,14,Pricing,Monthly subscription fee is too high.,Low
+run2,15,Product Quality,Charger overheats and smells like plastic.,High
+run2,16,Account Access,Activation email never arrived.,High
+run2,17,Customer Support,Frustrating wait time for problem resolution.,Medium
+run2,18,Technical Issue,Dashboard charts blank and export does nothing.,High
+run2,19,Delivery,Courier left package at the wrong building.,Medium
+run2,20,Pricing,Premium plan feels overpriced.,Low
+run2,21,Product Quality,Lid does not close and looks warped.,High
+run2,22,Account Access,Getting invalid session error right after login.,High
+run2,23,Customer Support,Nobody followed up on promised replacement.,Medium
+run2,24,Technical Issue,Search page times out when filtering.,Medium
+run3,1,Delivery,Parcel arrived late with a damaged box.,Medium
+run3,2,Pricing,Charged twice and awaiting refund.,Medium
+run3,3,Product Quality,Headphones stopped working after a week.,High
+run3,4,Account Access,Cannot sign in despite password resets.,High
+run3,5,Customer Support,Slow support response failing to answer questions.,Medium
+run3,6,Technical Issue,App crashes on the billing page.,High
+run3,7,Delivery,Delivery was much slower than promised.,Medium
+run3,8,Pricing,Discount code disappeared before payment.,Low
+run3,9,Product Quality,Jacket stitching came loose after washing.,Medium
+run3,10,Account Access,Cannot log in on laptop after password change.,High
+run3,11,Customer Support,Had to repeat issue to multiple staff members.,Low
+run3,12,Technical Issue,Website freezes when uploading ID document.,High
+run3,13,Delivery,Order never arrived and tracking is stuck.,High
+run3,14,Pricing,Monthly subscription fee is too high.,Low
+run3,15,Product Quality,Charger overheats and smells like plastic.,High
+run3,16,Account Access,Activation email never arrived.,High
+run3,17,Customer Support,Frustrating wait time for problem resolution.,Low
+run3,18,Technical Issue,Dashboard charts blank and export does nothing.,High
+run3,19,Delivery,Courier left package at wrong building.,Low
+run3,20,Pricing,Premium plan feels overpriced.,Low
+run3,21,Product Quality,Lid does not close and looks warped.,Medium
+run3,22,Account Access,Getting invalid session error right after login.,High
+run3,23,Customer Support,Nobody followed up on promised replacement.,Medium
+run3,24,Technical Issue,Search page times out when filtering.,High
