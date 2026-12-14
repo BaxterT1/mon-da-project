@@ -1,0 +1,162 @@
+[
+    {
+        "REGION":"Australian Capital Territory",
+        "TIME_PERIOD":"2025-Q1",
+        "population":483462.0
+    },
+    {
+        "REGION":"Australian Capital Territory",
+        "TIME_PERIOD":"2025-Q2",
+        "population":484681.0
+    },
+    {
+        "REGION":"Australian Capital Territory",
+        "TIME_PERIOD":"2025-Q3",
+        "population":486197.0
+    },
+    {
+        "REGION":"Australian Capital Territory",
+        "TIME_PERIOD":"2025-Q4",
+        "population":487259.0
+    },
+    {
+        "REGION":"New South Wales",
+        "TIME_PERIOD":"2025-Q1",
+        "population":8573134.0
+    },
+    {
+        "REGION":"New South Wales",
+        "TIME_PERIOD":"2025-Q2",
+        "population":8587369.0
+    },
+    {
+        "REGION":"New South Wales",
+        "TIME_PERIOD":"2025-Q3",
+        "population":8618132.0
+    },
+    {
+        "REGION":"New South Wales",
+        "TIME_PERIOD":"2025-Q4",
+        "population":8635200.0
+    },
+    {
+        "REGION":"Northern Territory",
+        "TIME_PERIOD":"2025-Q1",
+        "population":264934.0
+    },
+    {
+        "REGION":"Northern Territory",
+        "TIME_PERIOD":"2025-Q2",
+        "population":265978.0
+    },
+    {
+        "REGION":"Northern Territory",
+        "TIME_PERIOD":"2025-Q3",
+        "population":267088.0
+    },
+    {
+        "REGION":"Northern Territory",
+        "TIME_PERIOD":"2025-Q4",
+        "population":267703.0
+    },
+    {
+        "REGION":"Queensland",
+        "TIME_PERIOD":"2025-Q1",
+        "population":5649383.0
+    },
+    {
+        "REGION":"Queensland",
+        "TIME_PERIOD":"2025-Q2",
+        "population":5670203.0
+    },
+    {
+        "REGION":"Queensland",
+        "TIME_PERIOD":"2025-Q3",
+        "population":5693246.0
+    },
+    {
+        "REGION":"Queensland",
+        "TIME_PERIOD":"2025-Q4",
+        "population":5713326.0
+    },
+    {
+        "REGION":"South Australia",
+        "TIME_PERIOD":"2025-Q1",
+        "population":1898449.0
+    },
+    {
+        "REGION":"South Australia",
+        "TIME_PERIOD":"2025-Q2",
+        "population":1901652.0
+    },
+    {
+        "REGION":"South Australia",
+        "TIME_PERIOD":"2025-Q3",
+        "population":1907269.0
+    },
+    {
+        "REGION":"South Australia",
+        "TIME_PERIOD":"2025-Q4",
+        "population":1910780.0
+    },
+    {
+        "REGION":"Tasmania",
+        "TIME_PERIOD":"2025-Q1",
+        "population":577297.0
+    },
+    {
+        "REGION":"Tasmania",
+        "TIME_PERIOD":"2025-Q2",
+        "population":577827.0
+    },
+    {
+        "REGION":"Tasmania",
+        "TIME_PERIOD":"2025-Q3",
+        "population":578439.0
+    },
+    {
+        "REGION":"Tasmania",
+        "TIME_PERIOD":"2025-Q4",
+        "population":579085.0
+    },
+    {
+        "REGION":"Victoria",
+        "TIME_PERIOD":"2025-Q1",
+        "population":7044730.0
+    },
+    {
+        "REGION":"Victoria",
+        "TIME_PERIOD":"2025-Q2",
+        "population":7064041.0
+    },
+    {
+        "REGION":"Victoria",
+        "TIME_PERIOD":"2025-Q3",
+        "population":7093876.0
+    },
+    {
+        "REGION":"Victoria",
+        "TIME_PERIOD":"2025-Q4",
+        "population":7116016.0
+    },
+    {
+        "REGION":"Western Australia",
+        "TIME_PERIOD":"2025-Q1",
+        "population":3032024.0
+    },
+    {
+        "REGION":"Western Australia",
+        "TIME_PERIOD":"2025-Q2",
+        "population":3044966.0
+    },
+    {
+        "REGION":"Western Australia",
+        "TIME_PERIOD":"2025-Q3",
+        "population":3062838.0
+    },
+    {
+        "REGION":"Western Australia",
+        "TIME_PERIOD":"2025-Q4",
+        "population":3075864.0
+    }
+]

@@ -1,0 +1,25 @@
+record_id,country,channel,created_date,feedback_text
+1,South Africa,Email,2026-02-01,The parcel arrived four days late and the box was damaged.
+2,Australia,Web form,2026-02-02,I was charged twice for the same order and still have not received a refund.
+3,UK,Chat,2026-02-03,The headphones stopped working after one week of normal use.
+4,India,Email,2026-02-04,I reset my password twice but I still cannot sign in to my account.
+5,UAE,Web form,2026-02-05,Your support team took three days to reply and never answered my actual question.
+6,South Africa,Email,2026-02-06,The mobile app crashes every time I open the billing page.
+7,Australia,Chat,2026-02-07,"The shoes look good, but delivery took much longer than promised."
+8,UK,Email,2026-02-08,The discount code was shown at checkout but disappeared before payment.
+9,India,Web form,2026-02-09,The jacket stitching came loose after the first wash.
+10,UAE,Chat,2026-02-10,I can log in on my phone but not on my laptop after changing my password.
+11,South Africa,Email,2026-02-11,"The agent was polite, but I had to repeat my issue to three different people."
+12,Australia,Web form,2026-02-12,The website freezes when I try to upload my ID document.
+13,UK,Email,2026-02-13,"My order never arrived, and the tracking link has shown the same status for a week."
+14,India,Chat,2026-02-14,The monthly subscription fee is too high compared with similar services.
+15,UAE,Web form,2026-02-15,The charger overheats and smells like plastic after ten minutes.
+16,South Africa,Chat,2026-02-16,"I created an account successfully, but the activation email never arrived."
+17,Australia,Email,2026-02-17,"Support eventually fixed the problem, but the wait time was frustrating."
+18,UK,Web form,2026-02-18,"The dashboard loads, but the charts are blank and the export button does nothing."
+19,India,Email,2026-02-19,"Great product overall, but the courier left it at the wrong building first."
+20,UAE,Chat,2026-02-20,"I like the service, but the premium plan feels overpriced for what it includes."
+21,South Africa,Web form,2026-02-21,The lid does not close properly and one side looks warped.
+22,Australia,Email,2026-02-22,"I keep getting an error saying my session is invalid, even right after login."
+23,UK,Chat,2026-02-23,"The replies were friendly, but nobody followed up on the promised replacement."
+24,India,Web form,2026-02-24,The search page keeps timing out when I filter by category.
